@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.enerplate-app {
+  --ep-blue: #0064b0;
+  --ep-dark: #0f172a;
+}
+
+.text-ep-blue {
+  color: var(--ep-blue);
+}
+
+.bg-ep-blue {
+  background-color: var(--ep-blue);
+}
+
+/* Vercel Toolbar와 Comment 아이콘 강제 숨김 */
+[data-vercel-toolbar],
+[data-vercel-toolbar-root],
+.vercel-live-feedback-button,
+.vercel-toolbar-button,
+iframe[title*="vercel"],
+iframe[src*="vercel"],
+[class*="VercelToolbar"],
+[id*="vercel-toolbar"],
+button[aria-label*="Vercel"],
+button[aria-label*="Comment"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
